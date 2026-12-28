@@ -2,7 +2,7 @@
 layout: page
 permalink: /research/
 title: Research
-description: My research interest lies in Microeconomics, with a focus on Micro Theory and Experimental Economics. Recently, I've been particularly interested in information transmission broadly defined, including persuasion, cheap talk, information design and disclosure.
+description: My research interest lies in the field of behavioral game theory, matching theory and mechanism design. 
 nav: true
 nav_order: 2
 
