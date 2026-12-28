@@ -32,14 +32,16 @@
   contents:
     - title: Economics
       items:
-        - "The Principles of Economics, Thinking and Methods: 97/4.0"
         - "Principles of Economics: 88/3.7"
         - "Intermediate Microeconomics: 93/4.0"
         - "Intermediate Macroeconomics: 87/3.7"
         - "Econometrics: 97/4.0"
         - "Mathematical Economics: 95/4.0"
+        - "Game Theory"
+        - "Advanced Microeconomics III (PhD-level, coursework only, instructed by <a href=\"https://sites.google.com/view/hugaoji\" target=\"_blank\">Prof. Gaoji Hu</a>)"
     - title: Quantitative
       items:
-        - "Mathematical Analysis I, II, III: 91/4.0, 93/4.0, 96/4.0, respectively."
-        - "Advanced Algebra I, II: 96/4.0, 99/4.0, respectively."
+        - "Mathematical Analysis I, II, III: 91/4.0, 93/4.0, 96/4.0"
+        - "Advanced Algebra I, II: 96/4.0, 99/4.0"
         - "Probability Theory and Mathematical Statistics: 91/4.0"
+        - "Real Analysis"
